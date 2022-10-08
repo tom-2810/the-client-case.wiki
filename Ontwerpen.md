@@ -5,7 +5,7 @@ Tijdens het schetsen kwam ik uiteindelijk bij een uitklapbaar design. Hierdoor k
 Daarentegen zou de gebruiker de vrijheid hebben om veel informatie te openen. Maar eerst probeerde ik een soort article uit te werken,
  met anchorpoints als navigatie. 
 
-<img src="https://user-images.githubusercontent.com/112861614/194711407-444d14e6-f8c0-4ae7-9eba-dda6c44b639c.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/112861614/194711407-444d14e6-f8c0-4ae7-9eba-dda6c44b639c.jpg" width="600">
 
 Toen heb ik d.m.v. details een uitklapbaar ontwerp gemaakt. Dit ziet er veel overzichtelijker uit en zorgt voor kortere stukken tekst. 
 Dat maakt het beter leesbaar. Daarnaast besloot ik, na wat feedback, toepasselijke afbeeldingen toe te voegen.

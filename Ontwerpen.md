@@ -18,7 +18,7 @@ Dat maakt het beter leesbaar. Daarnaast besloot ik, na wat feedback, toepasselij
 
 Nu ging ik mijn ontwerpen in Figma uitwerken. Hieronder staan de resultaten.
 
-<img src="https://user-images.githubusercontent.com/112861614/194711586-9123ae61-cef7-484d-b494-49bfe1eb6c63.png" height="700">
+<img src="https://user-images.githubusercontent.com/112861614/194711586-9123ae61-cef7-484d-b494-49bfe1eb6c63.png" width="500">
 
 <img src="https://user-images.githubusercontent.com/112861614/194711618-391fe501-4fd0-4532-a3c4-9dfd4c82865e.png" height="700">
 

@@ -12,4 +12,4 @@ Vervoerregio Amsterdam wil door middel van een digitale tool andere vervoerders,
 
 ## 🤯 Richtlijnen
 
-Hiermee kon ik de WCAG website analyseren, om beter kennis te maken met de richtlijnen. Dit bleek een enorme lijst te zijn, of eigenlijk gewoon oneindig. Deze informatie wil de klant in "Jip en Janneke taal" als tool kunnen uitgeven. Een behoorlijke opgave dus. Daarom heb ik besloten om de informatie te verwerken binnen een simpele manier van navigeren. Aangezien de doelgroep (developers) de vakjargon begrijpen. Gelukkig was de WCAG website al verdeeld in verschillende principes. Hier wil ik mij aan houden om het overzichtelijk te houden.
+Hiermee kon ik de WCAG website analyseren, om beter kennis te maken met de richtlijnen. Dit bleek een enorme lijst te zijn, of eigenlijk gewoon oneindig. Deze informatie wil de klant in "Jip en Janneke taal" als tool kunnen uitgeven. Een behoorlijke opgave dus. Daarom heb ik besloten om de informatie te verwerken binnen een simpele manier van navigeren. Gelukkig was de WCAG website al verdeeld in verschillende principes. Hier wil ik mij aan houden om het overzichtelijk te houden.

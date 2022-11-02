@@ -17,3 +17,5 @@ Het Toolboard is nog in de maak, maar de componenten heb ik wel. De WCAG-princip
 
 ## Responsive
 
+Ik heb zowel een desktop versie als een mobile versie gemaakt. Dit heb ik gedaan door gebruik te maken van twee media queries. 
+De eerste heeft een breakpoint op `1650px` en verandert de kolommen van de `#uitleg` `<section>` naar `grid-template-columns: repeat(2, 1fr);`. Dit zorgt ervoor dat de kolommen zo veel mogelijk ruimte binnen deze sectie innemen, zodat de content zolang mogelijk leesbaar blijft en de scherm breedte niet wordt overschreden. Ook past deze breakpoint de letter groottes aan naar `[var(](font-size: var(--medium-size);)`

@@ -13,3 +13,7 @@ Vervoerregio Amsterdam wil door middel van een digitale tool andere vervoerders,
 ## 🤯 Richtlijnen
 
 Hiermee kon ik de WCAG website analyseren, om beter kennis te maken met de richtlijnen. Dit bleek een enorme lijst te zijn, of eigenlijk gewoon oneindig. Deze informatie wil de klant in "Jip en Janneke taal" als tool kunnen uitgeven. Een behoorlijke opgave dus. Daarom heb ik besloten om de informatie te verwerken binnen een simpele manier van navigeren. Gelukkig was de WCAG website al verdeeld in verschillende principes. Hier wil ik mij aan houden om het overzichtelijk te houden.
+
+## User Stories
+- [vervoerregio-amsterdam #2](https://github.com/fdnd-agency/vervoerregio-amsterdam/issues/2)
+Als organisatie wil ik meer informatie over een toegankelijkheidsverbetering kunnen lezen zodat ik beter begrijp waarom en hoe het helpt mijn website/app toegankelijker te maken #2

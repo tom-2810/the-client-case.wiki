@@ -8,9 +8,6 @@ Na het volgen van the-client-case leertaak heb ik geleerd hoe ik aan de hand van
 
 De focus van deze sprint ligt op het maken van een opdracht voor een opdrachtgever en het presenteren van het resultaat.
 
-### User Stories
-
-
 Voor deze leertaak gelden de gedragscriteria voor sprint 2:
 
 * Je past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.

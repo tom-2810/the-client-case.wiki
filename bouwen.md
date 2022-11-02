@@ -1,6 +1,6 @@
 ## 🛫 Take-Off
 
-Ik ben meerdere keren door de bouwfase gelopen, omdat ik meerdere ontwerpen wilde uitwerken. 
+Ik heb meerdere keren door de bouwfase doorlopen, omdat ik meerdere ontwerpen wilde uitwerken. 
 Na de sprint review heb ik namelijk geprobeerd de ontvangen feedback zo goed mogelijk te verwerken.
 En door verschillende websites te laten zien aan de opdrachtgevers krijg ik een breder beeld van hun wensen.
 

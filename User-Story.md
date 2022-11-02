@@ -1,2 +1,0 @@
-[vervoerregio-amsterdam #2](https://github.com/fdnd-agency/vervoerregio-amsterdam/issues/2)
-Als organisatie wil ik meer informatie over een toegankelijkheidsverbetering kunnen lezen zodat ik beter begrijp waarom en hoe het helpt mijn website/app toegankelijker te maken #2

@@ -3,6 +3,9 @@
 Ik heb meerdere keren door de bouwfase doorlopen, omdat ik meerdere ontwerpen wilde uitwerken. 
 Na de sprint review heb ik namelijk geprobeerd de ontvangen feedback zo goed mogelijk te verwerken.
 En door verschillende websites te laten zien aan de opdrachtgevers krijg ik een breder beeld van hun wensen.
+Het begon met een enkele pagina, waarin ik een grid vulde met WCAG principes of toepasselijke afbeeldingen.
+De volgende dag had ik meteen een ander ontwerp, dat veel duidelijk was. Dit heb ik uitgewerkt en getoond aan de opdrachtgevers tijdens sprint review 1.
+Na de ontvangen feedback heb ik deze twee laten samensmelten. Hieronder behandel ik mijn laatst uitgewerkte ontwerp.
 
 ## Landingpage
 

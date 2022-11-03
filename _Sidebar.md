@@ -1,0 +1,6 @@
+* [Home](https://github.com/tom-2810/the-client-case/wiki)
+* [Analyseren](https://github.com/tom-2810/the-client-case/wiki/Analyseren)
+* [Ontwerpen](https://github.com/tom-2810/the-client-case/wiki/Ontwerpen)
+* [Bouwen](https://github.com/tom-2810/the-client-case/wiki/Bouwen)
+* [Integreren](https://github.com/tom-2810/the-client-case/wiki/Integreren)
+* [Testen](https://github.com/tom-2810/the-client-case/wiki/Testen)

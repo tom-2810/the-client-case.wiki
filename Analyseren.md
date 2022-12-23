@@ -23,4 +23,10 @@ Hiermee kon ik de WCAG website analyseren, om beter kennis te maken met de richt
 
 - [#17 Als gebruiker wil ik een soort interactieve checklist kunnen bijhouden over de wettelijke toegankelijkheidsrichtlijnen voor mijn eigen website](https://github.com/fdnd-agency/vervoerregio-amsterdam/issues/17)
 
+- [#16 Als bezoeker zou ik de tool willen delen op social media](https://github.com/fdnd-agency/vervoerregio-amsterdam/issues/16)
+
+- [#15 Als bezoeker van de tool wil ik contactinformatie kunnen achterhalen over wie de eigenaar/maker van deze tool is](https://github.com/fdnd-agency/vervoerregio-amsterdam/issues/15)
+
+- [#5 Als organisatie wil ik weten waar ik terecht kan bij vragen, zodat ik meer duidelijkheid kan krijgen over toegankelijkheidsverbeteringen](https://github.com/fdnd-agency/vervoerregio-amsterdam/issues/5)
+
 - [Donkere modus](https://github.com/orgs/fdnd-agency/projects/8)

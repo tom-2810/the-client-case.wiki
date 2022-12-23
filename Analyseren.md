@@ -29,4 +29,8 @@ Hiermee kon ik de WCAG website analyseren, om beter kennis te maken met de richt
 
 - [#5 Als organisatie wil ik weten waar ik terecht kan bij vragen, zodat ik meer duidelijkheid kan krijgen over toegankelijkheidsverbeteringen](https://github.com/fdnd-agency/vervoerregio-amsterdam/issues/5)
 
+- [#1 Als organisatie wil ik een overzicht van toegankelijkheidsverbeteringen kunnen bekijken, zodat ik een gevoel kan krijgen wat er moet gebeuren om mijn website/app toegankelijker te maken op het terrein van waarneembaarheid, robuustheid, begrijpelijkheid en bedienbaarheid](https://github.com/fdnd-agency/vervoerregio-amsterdam/issues/1)
+
 - [Donkere modus](https://github.com/orgs/fdnd-agency/projects/8)
+
+- Back to Top button
